@@ -5163,7 +5163,7 @@
         "AddressLine4": "Glasgow",
         "PostCode": "G52 4LY",
         "RatingValue": "Pass",
-        "RatingDate": "2024-11-20T00:00:00",
+        "RatingDate": "2026-11-10T00:00:00",
         "LocalAuthorityName": "Renfrewshire",
         "LocalAuthorityCode": "788",
         "LocalAuthorityBusinessID": "71924"
@@ -5313,7 +5313,7 @@
         "AddressLine4": "",
         "PostCode": "FY1 4SR",
         "RatingValue": "5",
-        "RatingDate": "2024-10-02T00:00:00",
+        "RatingDate": "2026-11-09T00:00:00",
         "LocalAuthorityName": "Blackpool",
         "LocalAuthorityCode": "898",
         "LocalAuthorityBusinessID": "765927"
@@ -6223,31 +6223,6 @@
         "coordinates": [
           -2.959482,
           51.873294
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "FHRSID": 185234,
-        "BusinessName": "Greggs",
-        "BusinessTypeID": 4613,
-        "AddressLine1": "",
-        "AddressLine2": "53 Monnow Street",
-        "AddressLine3": "Monmouth",
-        "AddressLine4": "Monmouthshire",
-        "PostCode": "NP25 3EW",
-        "RatingValue": "5",
-        "RatingDate": "2024-12-05T00:00:00",
-        "LocalAuthorityName": "Monmouthshire",
-        "LocalAuthorityCode": "562",
-        "LocalAuthorityBusinessID": "R056CM53MO/1"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.718385,
-          51.810547
         ]
       }
     },
@@ -8129,31 +8104,6 @@
     {
       "type": "Feature",
       "properties": {
-        "FHRSID": 229740,
-        "BusinessName": "Greggs Plc",
-        "BusinessTypeID": 4613,
-        "AddressLine1": "2 High Street",
-        "AddressLine2": "Cleator Moor",
-        "AddressLine3": "Cumbria",
-        "AddressLine4": "",
-        "PostCode": "CA25 5AB",
-        "RatingValue": "5",
-        "RatingDate": "2025-05-08T00:00:00",
-        "LocalAuthorityName": "Cumberland",
-        "LocalAuthorityCode": "055",
-        "LocalAuthorityBusinessID": "PI/000033044"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -3.516795,
-          54.521752
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "FHRSID": 229837,
         "BusinessName": "Greggs",
         "BusinessTypeID": 4613,
@@ -9063,7 +9013,7 @@
         "AddressLine4": "Leamington Spa",
         "PostCode": "CV32 4DE",
         "RatingValue": "5",
-        "RatingDate": "2024-10-22T00:00:00",
+        "RatingDate": "2026-11-19T00:00:00",
         "LocalAuthorityName": "Warwick",
         "LocalAuthorityCode": "321",
         "LocalAuthorityBusinessID": "5306"
@@ -11113,7 +11063,7 @@
         "AddressLine4": "",
         "PostCode": "DL13 4DH",
         "RatingValue": "5",
-        "RatingDate": "2024-11-18T00:00:00",
+        "RatingDate": "2026-11-22T00:00:00",
         "LocalAuthorityName": "Durham",
         "LocalAuthorityCode": "706",
         "LocalAuthorityBusinessID": "301"
@@ -12512,8 +12462,8 @@
         "AddressLine3": "Bradford",
         "AddressLine4": "",
         "PostCode": "BD7 1AZ",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
+        "RatingValue": "3",
+        "RatingDate": "2026-10-26T00:00:00",
         "LocalAuthorityName": "Bradford",
         "LocalAuthorityCode": "404",
         "LocalAuthorityBusinessID": "135755"
@@ -14038,7 +13988,7 @@
         "AddressLine4": "",
         "PostCode": "DN1 3JZ",
         "RatingValue": "5",
-        "RatingDate": "2024-09-26T00:00:00",
+        "RatingDate": "2026-10-23T00:00:00",
         "LocalAuthorityName": "Doncaster",
         "LocalAuthorityCode": "408",
         "LocalAuthorityBusinessID": "PI/000036691"
@@ -15813,7 +15763,7 @@
         "AddressLine4": "",
         "PostCode": "DN4 5PH",
         "RatingValue": "5",
-        "RatingDate": "2024-10-24T00:00:00",
+        "RatingDate": "2026-11-19T00:00:00",
         "LocalAuthorityName": "Doncaster",
         "LocalAuthorityCode": "408",
         "LocalAuthorityBusinessID": "PI/000190136"
@@ -16348,6 +16298,106 @@
         "coordinates": [
           -2.717784,
           52.056139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 490165,
+        "BusinessName": "Greggs",
+        "BusinessTypeID": 4613,
+        "AddressLine1": "",
+        "AddressLine2": "181 High Street",
+        "AddressLine3": "Hounslow",
+        "AddressLine4": "",
+        "PostCode": "TW3 1BL",
+        "RatingValue": "5",
+        "RatingDate": "2026-05-12T00:00:00",
+        "LocalAuthorityName": "Hounslow",
+        "LocalAuthorityCode": "518",
+        "LocalAuthorityBusinessID": "14343"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3609235,
+          51.4689099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 490395,
+        "BusinessName": "Greggs",
+        "BusinessTypeID": 4613,
+        "AddressLine1": "",
+        "AddressLine2": "382 Staines Road",
+        "AddressLine3": "Bedfont",
+        "AddressLine4": "",
+        "PostCode": "TW14 8BT",
+        "RatingValue": "5",
+        "RatingDate": "2022-09-09T00:00:00",
+        "LocalAuthorityName": "Hounslow",
+        "LocalAuthorityCode": "518",
+        "LocalAuthorityBusinessID": "25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4294818,
+          51.453662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 490405,
+        "BusinessName": "Greggs",
+        "BusinessTypeID": 4613,
+        "AddressLine1": "8 Trinity Parade",
+        "AddressLine2": "High Street",
+        "AddressLine3": "Hounslow",
+        "AddressLine4": "",
+        "PostCode": "TW3 1HG",
+        "RatingValue": "5",
+        "RatingDate": "2026-02-16T00:00:00",
+        "LocalAuthorityName": "Hounslow",
+        "LocalAuthorityCode": "518",
+        "LocalAuthorityBusinessID": "2536"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.36387699842453,
+          51.468677520752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 490970,
+        "BusinessName": "Greggs",
+        "BusinessTypeID": 4613,
+        "AddressLine1": "Unit 22b The Centre",
+        "AddressLine2": "High Street",
+        "AddressLine3": "Feltham",
+        "AddressLine4": "",
+        "PostCode": "TW13 4AU",
+        "RatingValue": "5",
+        "RatingDate": "2026-05-27T00:00:00",
+        "LocalAuthorityName": "Hounslow",
+        "LocalAuthorityCode": "518",
+        "LocalAuthorityBusinessID": "6465"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.409943,
+          51.4466685
         ]
       }
     },
@@ -18773,6 +18823,31 @@
         "coordinates": [
           -1.6024189,
           54.9624018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 580981,
+        "BusinessName": "Greggs",
+        "BusinessTypeID": 7844,
+        "AddressLine1": "",
+        "AddressLine2": "Heston services",
+        "AddressLine3": "Westbound",
+        "AddressLine4": "",
+        "PostCode": "TW5 9NB",
+        "RatingValue": "5",
+        "RatingDate": "2025-01-16T00:00:00",
+        "LocalAuthorityName": "Hounslow",
+        "LocalAuthorityCode": "518",
+        "LocalAuthorityBusinessID": "135103"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.396117985248566,
+          51.4865837097168
         ]
       }
     },
@@ -24538,7 +24613,7 @@
         "AddressLine4": "Birmingham",
         "PostCode": "B42 1AA",
         "RatingValue": "5",
-        "RatingDate": "2021-07-04T00:00:00",
+        "RatingDate": "2020-07-04T00:00:00",
         "LocalAuthorityName": "Birmingham",
         "LocalAuthorityCode": "402",
         "LocalAuthorityBusinessID": "PI/000630947"
@@ -25913,7 +25988,7 @@
         "AddressLine4": "Hampshire",
         "PostCode": "SO51 0HB",
         "RatingValue": "5",
-        "RatingDate": "2025-03-21T00:00:00",
+        "RatingDate": "2026-11-10T00:00:00",
         "LocalAuthorityName": "Test Valley",
         "LocalAuthorityCode": "142",
         "LocalAuthorityBusinessID": "16/00122/FOOD"
@@ -26488,7 +26563,7 @@
         "AddressLine4": "",
         "PostCode": "LN12 1AX",
         "RatingValue": "5",
-        "RatingDate": "2024-10-14T00:00:00",
+        "RatingDate": "2026-11-01T00:00:00",
         "LocalAuthorityName": "East Lindsey",
         "LocalAuthorityCode": "220",
         "LocalAuthorityBusinessID": "EHFDI/10468/16"
@@ -31763,7 +31838,7 @@
         "AddressLine4": "Penrith",
         "PostCode": "CA11 0DT",
         "RatingValue": "5",
-        "RatingDate": "2024-11-29T00:00:00",
+        "RatingDate": "2026-11-24T00:00:00",
         "LocalAuthorityName": "Westmorland and Furness",
         "LocalAuthorityCode": "056",
         "LocalAuthorityBusinessID": "8937"
@@ -34063,7 +34138,7 @@
         "AddressLine4": "North Lincolnshire",
         "PostCode": "DN18 5LQ",
         "RatingValue": "5",
-        "RatingDate": "2024-11-22T00:00:00",
+        "RatingDate": "2026-11-24T00:00:00",
         "LocalAuthorityName": "North Lincolnshire",
         "LocalAuthorityCode": "864",
         "LocalAuthorityBusinessID": "130061"
@@ -35288,7 +35363,7 @@
         "AddressLine4": "Renfrewshire",
         "PostCode": "PA1 2UZ",
         "RatingValue": "Pass",
-        "RatingDate": "2024-11-13T00:00:00",
+        "RatingDate": "2026-11-12T00:00:00",
         "LocalAuthorityName": "Renfrewshire",
         "LocalAuthorityCode": "788",
         "LocalAuthorityBusinessID": "78654"
@@ -36088,7 +36163,7 @@
         "AddressLine4": "Kidsgrove",
         "PostCode": "ST7 1LP",
         "RatingValue": "5",
-        "RatingDate": "2024-12-09T00:00:00",
+        "RatingDate": "2026-11-16T00:00:00",
         "LocalAuthorityName": "Newcastle-Under-Lyme",
         "LocalAuthorityCode": "290",
         "LocalAuthorityBusinessID": "82989"
@@ -37663,7 +37738,7 @@
         "AddressLine4": "",
         "PostCode": "B24 9FP",
         "RatingValue": "5",
-        "RatingDate": "2021-09-11T00:00:00",
+        "RatingDate": "2020-09-08T00:00:00",
         "LocalAuthorityName": "Birmingham",
         "LocalAuthorityCode": "402",
         "LocalAuthorityBusinessID": "PI/000671190"
@@ -38488,7 +38563,7 @@
         "AddressLine4": "",
         "PostCode": "ML2 7UR",
         "RatingValue": "Pass",
-        "RatingDate": "2024-11-28T00:00:00",
+        "RatingDate": "2026-11-25T00:00:00",
         "LocalAuthorityName": "North Lanarkshire",
         "LocalAuthorityCode": "779",
         "LocalAuthorityBusinessID": "C01HNL2BCA/1"
@@ -39213,7 +39288,7 @@
         "AddressLine4": "",
         "PostCode": "E14 4QS",
         "RatingValue": "5",
-        "RatingDate": "2025-01-24T00:00:00",
+        "RatingDate": "2026-11-06T00:00:00",
         "LocalAuthorityName": "Tower Hamlets",
         "LocalAuthorityCode": "530",
         "LocalAuthorityBusinessID": "208217"
@@ -39938,7 +40013,7 @@
         "AddressLine4": "",
         "PostCode": "B31 2UQ",
         "RatingValue": "5",
-        "RatingDate": "2021-06-10T00:00:00",
+        "RatingDate": "2020-06-11T00:00:00",
         "LocalAuthorityName": "Birmingham",
         "LocalAuthorityCode": "402",
         "LocalAuthorityBusinessID": "PI/000604418"
@@ -41654,6 +41729,31 @@
     {
       "type": "Feature",
       "properties": {
+        "FHRSID": 1545263,
+        "BusinessName": "Greggs PLC",
+        "BusinessTypeID": 7844,
+        "AddressLine1": "",
+        "AddressLine2": "203 High Street",
+        "AddressLine3": "Brentford",
+        "AddressLine4": "",
+        "PostCode": "TW8 8AH",
+        "RatingValue": "5",
+        "RatingDate": "2026-06-13T00:00:00",
+        "LocalAuthorityName": "Hounslow",
+        "LocalAuthorityCode": "518",
+        "LocalAuthorityBusinessID": "171250"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3083235,
+          51.4833146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "FHRSID": 1545615,
         "BusinessName": "Greggs",
         "BusinessTypeID": 1,
@@ -42762,8 +42862,8 @@
         "AddressLine3": "London",
         "AddressLine4": "Wandsworth",
         "PostCode": "SW15 4DQ",
-        "RatingValue": "4",
-        "RatingDate": "2024-11-28T00:00:00",
+        "RatingValue": "5",
+        "RatingDate": "2026-11-03T00:00:00",
         "LocalAuthorityName": "Wandsworth",
         "LocalAuthorityCode": "532",
         "LocalAuthorityBusinessID": "PI/000424227"
@@ -44235,7 +44335,7 @@
         "AddressLine1": "ATM WYBOSTON SERVICE STATION SOUTHBOUND GREAT NORTH ROAD",
         "AddressLine2": "",
         "AddressLine3": "WYBOSTON",
-        "AddressLine4": "",
+        "AddressLine4": "BEDFORD",
         "PostCode": "MK44 3AA",
         "RatingValue": "5",
         "RatingDate": "2026-03-07T00:00:00",
@@ -47813,7 +47913,7 @@
         "AddressLine4": "South Ayrshire",
         "PostCode": "KA8 0QA",
         "RatingValue": "Pass",
-        "RatingDate": "2025-06-11T00:00:00",
+        "RatingDate": "2026-11-23T00:00:00",
         "LocalAuthorityName": "South Ayrshire",
         "LocalAuthorityCode": "766",
         "LocalAuthorityBusinessID": "23/00161/COMM"
@@ -48505,15 +48605,15 @@
       "type": "Feature",
       "properties": {
         "FHRSID": 1693845,
-        "BusinessName": "Esso MFG White Horse Service Station also T/A Londis and Greggs",
+        "BusinessName": "Esso Service Station including Londis and Greggs",
         "BusinessTypeID": 4613,
         "AddressLine1": "",
         "AddressLine2": "Beccles Road",
         "AddressLine3": "Gorleston",
         "AddressLine4": "Great Yarmouth",
         "PostCode": "NR31 8BL",
-        "RatingValue": "4",
-        "RatingDate": "2024-11-25T00:00:00",
+        "RatingValue": "2",
+        "RatingDate": "2026-10-19T00:00:00",
         "LocalAuthorityName": "Great Yarmouth",
         "LocalAuthorityCode": "229",
         "LocalAuthorityBusinessID": "65134"
@@ -49981,7 +50081,7 @@
       "properties": {
         "FHRSID": 1729591,
         "BusinessName": "Greggs PLC",
-        "BusinessTypeID": 4613,
+        "BusinessTypeID": 1,
         "AddressLine1": "Unit 5",
         "AddressLine2": "Forge Retail Park",
         "AddressLine3": "Dudley Road",
@@ -50156,14 +50256,14 @@
       "properties": {
         "FHRSID": 1733222,
         "BusinessName": "Greggs",
-        "BusinessTypeID": 4613,
+        "BusinessTypeID": 1,
         "AddressLine1": "Tesco Stores Ltd Solent Road",
         "AddressLine2": "",
         "AddressLine3": "Havant",
         "AddressLine4": "",
         "PostCode": "PO9 1TR",
         "RatingValue": "5",
-        "RatingDate": "2024-07-05T00:00:00",
+        "RatingDate": "2026-11-08T00:00:00",
         "LocalAuthorityName": "Havant",
         "LocalAuthorityCode": "137",
         "LocalAuthorityBusinessID": "29348"
@@ -51129,6 +51229,31 @@
     {
       "type": "Feature",
       "properties": {
+        "FHRSID": 1752515,
+        "BusinessName": "Greggs",
+        "BusinessTypeID": 1,
+        "AddressLine1": "Asda Express",
+        "AddressLine2": "270 Heston Road",
+        "AddressLine3": "Hounslow",
+        "AddressLine4": "",
+        "PostCode": "TW5 0RG",
+        "RatingValue": "5",
+        "RatingDate": "2025-10-08T00:00:00",
+        "LocalAuthorityName": "Hounslow",
+        "LocalAuthorityCode": "518",
+        "LocalAuthorityBusinessID": "171420"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.3716213,
+          51.4884352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "FHRSID": 1752524,
         "BusinessName": "Gregg",
         "BusinessTypeID": 1,
@@ -51888,7 +52013,7 @@
         "AddressLine4": "Immingham",
         "PostCode": "DN40 2DY",
         "RatingValue": "5",
-        "RatingDate": "2025-01-31T00:00:00",
+        "RatingDate": "2026-11-20T00:00:00",
         "LocalAuthorityName": "North East Lincolnshire",
         "LocalAuthorityCode": "865",
         "LocalAuthorityBusinessID": "B43NEY-YGK170-KJME5K"
@@ -52588,7 +52713,7 @@
         "AddressLine4": "",
         "PostCode": "NE66 2BF",
         "RatingValue": "5",
-        "RatingDate": "2024-11-27T00:00:00",
+        "RatingDate": "2026-11-18T00:00:00",
         "LocalAuthorityName": "Northumberland",
         "LocalAuthorityCode": "707",
         "LocalAuthorityBusinessID": "60047"
@@ -53698,6 +53823,31 @@
         "coordinates": [
           -2.7127176,
           53.7871274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 1801022,
+        "BusinessName": "Greggs Express BAKERS",
+        "BusinessTypeID": 4613,
+        "AddressLine1": "Service Station",
+        "AddressLine2": "Northfield Avenue",
+        "AddressLine3": "Kettering",
+        "AddressLine4": "",
+        "PostCode": "NN16 8TB",
+        "RatingValue": "5",
+        "RatingDate": "2025-04-01T00:00:00",
+        "LocalAuthorityName": "North Northamptonshire",
+        "LocalAuthorityCode": "235",
+        "LocalAuthorityBusinessID": "25603"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.733556,
+          52.396767
         ]
       }
     },
@@ -55188,7 +55338,7 @@
         "AddressLine4": "",
         "PostCode": "TQ4 7TS",
         "RatingValue": "5",
-        "RatingDate": "2024-11-25T00:00:00",
+        "RatingDate": "2026-11-24T00:00:00",
         "LocalAuthorityName": "Torbay",
         "LocalAuthorityCode": "892",
         "LocalAuthorityBusinessID": "143357475642768"
@@ -61787,8 +61937,8 @@
         "AddressLine3": "Fakenham",
         "AddressLine4": "Norfolk",
         "PostCode": "NR21 8SW",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
+        "RatingValue": "5",
+        "RatingDate": "2026-10-29T00:00:00",
         "LocalAuthorityName": "North Norfolk",
         "LocalAuthorityCode": "231",
         "LocalAuthorityBusinessID": "PI/000089803"
@@ -61862,8 +62012,8 @@
         "AddressLine3": "Newcastle Upon Tyne",
         "AddressLine4": "",
         "PostCode": "NE13 8BZ",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
+        "RatingValue": "5",
+        "RatingDate": "2026-11-10T00:00:00",
         "LocalAuthorityName": "Newcastle Upon Tyne",
         "LocalAuthorityCode": "416",
         "LocalAuthorityBusinessID": "74717"
@@ -62512,8 +62662,8 @@
         "AddressLine3": "Worcestershire",
         "AddressLine4": "",
         "PostCode": "DY10 2JL",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
+        "RatingValue": "5",
+        "RatingDate": "2026-11-24T00:00:00",
         "LocalAuthorityName": "Wyre Forest",
         "LocalAuthorityCode": "153",
         "LocalAuthorityBusinessID": "26/01108/FOOD"
@@ -62923,6 +63073,106 @@
         "coordinates": [
           -1.4724281,
           52.4798292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 2018120,
+        "BusinessName": "Greggs",
+        "BusinessTypeID": 7844,
+        "AddressLine1": "Walcot Service Station",
+        "AddressLine2": "Dover Terrace",
+        "AddressLine3": "London Road",
+        "AddressLine4": "Walcot",
+        "PostCode": "BA1 6PF",
+        "RatingValue": "5",
+        "RatingDate": "2026-11-23T00:00:00",
+        "LocalAuthorityName": "Bath and North East Somerset",
+        "LocalAuthorityCode": "857",
+        "LocalAuthorityBusinessID": "26/00318/MIXED"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.352629,
+          51.392075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 2018506,
+        "BusinessName": "Greggs plc",
+        "BusinessTypeID": 4613,
+        "AddressLine1": "2 MORTON CRESCENT",
+        "AddressLine2": "",
+        "AddressLine3": "FENCE HOUSES",
+        "AddressLine4": "",
+        "PostCode": "DH4 6AD",
+        "RatingValue": "AwaitingInspection",
+        "RatingDate": "1901-01-01T00:00:00",
+        "LocalAuthorityName": "Durham",
+        "LocalAuthorityCode": "706",
+        "LocalAuthorityBusinessID": "GTS11A-LYDLGN-BC6BM4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.5094761,
+          54.8470292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 2018799,
+        "BusinessName": "Greggs plc",
+        "BusinessTypeID": 7839,
+        "AddressLine1": "132 Greenwood Way",
+        "AddressLine2": "Harwell",
+        "AddressLine3": "Didcot",
+        "AddressLine4": "",
+        "PostCode": "OX11 6GD",
+        "RatingValue": "AwaitingInspection",
+        "RatingDate": "1901-01-01T00:00:00",
+        "LocalAuthorityName": "Vale of White Horse",
+        "LocalAuthorityCode": "271",
+        "LocalAuthorityBusinessID": "Cx3030"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2715225,
+          51.6049592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 2019237,
+        "BusinessName": "MFG Canvey Greggs",
+        "BusinessTypeID": 4613,
+        "AddressLine1": "Street Record",
+        "AddressLine2": "Northwick Road",
+        "AddressLine3": "Canvey Island",
+        "AddressLine4": "Essex",
+        "PostCode": "",
+        "RatingValue": "AwaitingInspection",
+        "RatingDate": "1901-01-01T00:00:00",
+        "LocalAuthorityName": "Castle Point",
+        "LocalAuthorityCode": "112",
+        "LocalAuthorityBusinessID": "26/00077/FOOD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.558785621414321,
+          51.5223593475515
         ]
       }
     }

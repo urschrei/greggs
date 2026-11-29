@@ -854,31 +854,6 @@
     {
       "type": "Feature",
       "properties": {
-        "FHRSID": 294482,
-        "BusinessName": "Pret A Manger, Unit C",
-        "BusinessTypeID": 7844,
-        "AddressLine1": "Fountain House Unit A",
-        "AddressLine2": "130 Fenchurch Street",
-        "AddressLine3": "London",
-        "AddressLine4": "",
-        "PostCode": "EC3M 5DJ",
-        "RatingValue": "5",
-        "RatingDate": "2023-05-02T00:00:00",
-        "LocalAuthorityName": "City of London Corporation",
-        "LocalAuthorityCode": "508",
-        "LocalAuthorityBusinessID": "PI/000014735"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.0817028,
-          51.5118089
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "FHRSID": 294501,
         "BusinessName": "Pret A Manger",
         "BusinessTypeID": 7844,
@@ -4329,31 +4304,6 @@
     {
       "type": "Feature",
       "properties": {
-        "FHRSID": 724315,
-        "BusinessName": "Pret A Manger",
-        "BusinessTypeID": 1,
-        "AddressLine1": "Pret A Manger",
-        "AddressLine2": "12 Parkfield Street",
-        "AddressLine3": "London",
-        "AddressLine4": "N1 0PS",
-        "PostCode": "N1 0PS",
-        "RatingValue": "5",
-        "RatingDate": "2025-12-10T00:00:00",
-        "LocalAuthorityName": "Islington",
-        "LocalAuthorityCode": "519",
-        "LocalAuthorityBusinessID": "PI/000263823"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.1059656,
-          51.5341996
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "FHRSID": 724316,
         "BusinessName": "Pret A Manger",
         "BusinessTypeID": 1,
@@ -7404,31 +7354,6 @@
     {
       "type": "Feature",
       "properties": {
-        "FHRSID": 1496104,
-        "BusinessName": "Pret A Manager",
-        "BusinessTypeID": 1,
-        "AddressLine1": "2 Cornmarket Street",
-        "AddressLine2": "Oxford",
-        "AddressLine3": "Oxfordshire",
-        "AddressLine4": "",
-        "PostCode": "OX1 3EX",
-        "RatingValue": "5",
-        "RatingDate": "2026-01-28T00:00:00",
-        "LocalAuthorityName": "Oxford City",
-        "LocalAuthorityCode": "269",
-        "LocalAuthorityBusinessID": "22/00074/COM"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.25774,
-          51.752356
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "FHRSID": 1496105,
         "BusinessName": "Pret A Manager",
         "BusinessTypeID": 1,
@@ -8004,31 +7929,6 @@
     {
       "type": "Feature",
       "properties": {
-        "FHRSID": 1574143,
-        "BusinessName": "Pret A Manger",
-        "BusinessTypeID": 1,
-        "AddressLine1": "37 George Street",
-        "AddressLine2": "",
-        "AddressLine3": "Richmond",
-        "AddressLine4": "Richmond Upon Thames",
-        "PostCode": "TW9 1HY",
-        "RatingValue": "5",
-        "RatingDate": "2024-11-12T00:00:00",
-        "LocalAuthorityName": "Richmond-Upon-Thames",
-        "LocalAuthorityCode": "527",
-        "LocalAuthorityBusinessID": "PI/000423034"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.3035163,
-          51.4608931
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "FHRSID": 1577027,
         "BusinessName": "Pret A Manger",
         "BusinessTypeID": 1,
@@ -8431,7 +8331,7 @@
       "properties": {
         "FHRSID": 1613484,
         "BusinessName": "Pret A Manger",
-        "BusinessTypeID": 1,
+        "BusinessTypeID": 7841,
         "AddressLine1": "Unit 7a The Junction Shopping Centre 20 St Johns Hill",
         "AddressLine2": "",
         "AddressLine3": "London",
@@ -9023,31 +8923,6 @@
         "coordinates": [
           -1.0369048,
           51.4237484
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "FHRSID": 1689847,
-        "BusinessName": "Pret A Manger At BP Thamesmead",
-        "BusinessTypeID": 7844,
-        "AddressLine1": "Service Station",
-        "AddressLine2": "Harrow Manorway",
-        "AddressLine3": "London",
-        "AddressLine4": "",
-        "PostCode": "SE2 9SA",
-        "RatingValue": "5",
-        "RatingDate": "2026-02-05T00:00:00",
-        "LocalAuthorityName": "Bexley",
-        "LocalAuthorityCode": "503",
-        "LocalAuthorityBusinessID": "24/00014/CP"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          0.12143100053072,
-          51.4933624267578
         ]
       }
     },
@@ -10206,7 +10081,7 @@
       "properties": {
         "FHRSID": 1833015,
         "BusinessName": "Pret a Manger Ltd",
-        "BusinessTypeID": 1,
+        "BusinessTypeID": 7841,
         "AddressLine1": "21 Wimbledon Bridge",
         "AddressLine2": "",
         "AddressLine3": "Wimbledon",
@@ -10606,7 +10481,7 @@
       "properties": {
         "FHRSID": 1896594,
         "BusinessName": "Pret A Manger (Europe) Ltd",
-        "BusinessTypeID": 1,
+        "BusinessTypeID": 7841,
         "AddressLine1": "Richmond Railway Station Kew Road",
         "AddressLine2": "",
         "AddressLine3": "Richmond",
