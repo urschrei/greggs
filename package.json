@@ -25,15 +25,15 @@
     "@turf/helpers": "^7.4.0",
     "@turf/nearest-point": "^7.4.0",
     "bootstrap": "^5.3.9",
-    "maplibre-gl": "^6.19.0"
+    "maplibre-gl": "^6.20.0"
   },
   "devDependencies": {
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "esbuild": "^0.28.2",
     "esbuild-plugin-browserslist": "^4.0.0",
     "esbuild-plugin-eslint": "^0.3.12",
     "esbuild-sass-plugin": "^3.7.0",
-    "eslint": "^10.15.0",
-    "postcss": "^8.5.33"
+    "eslint": "^10.16.0",
+    "postcss": "^8.5.34"
   }
 }
