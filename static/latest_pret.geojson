@@ -987,8 +987,8 @@
         "AddressLine3": "",
         "AddressLine4": "",
         "PostCode": "EC2V 7HR",
-        "RatingValue": "5",
-        "RatingDate": "2022-08-17T00:00:00",
+        "RatingValue": "AwaitingPublication",
+        "RatingDate": "1900-01-01T00:00:00",
         "LocalAuthorityName": "City of London Corporation",
         "LocalAuthorityCode": "508",
         "LocalAuthorityBusinessID": "PI/000016283"
@@ -2357,11 +2357,11 @@
         "FHRSID": 427763,
         "BusinessName": "Pret A Manger",
         "BusinessTypeID": 1,
-        "AddressLine1": "BASEMENT AND GROUND FLOOR PART 25 VILLIERS STREET",
+        "AddressLine1": "75b Verde 10 Bressenden Place",
         "AddressLine2": "",
-        "AddressLine3": "LONDON",
+        "AddressLine3": "London",
         "AddressLine4": "",
-        "PostCode": "WC2N 6ND",
+        "PostCode": "SW1E 5DH",
         "RatingValue": "2",
         "RatingDate": "2026-08-19T00:00:00",
         "LocalAuthorityName": "Westminster",
@@ -2371,8 +2371,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.1238034,
-          51.5082184
+          -0.1425974,
+          51.4981454
         ]
       }
     },
@@ -2538,7 +2538,7 @@
         "AddressLine4": "",
         "PostCode": "WC2N 4JH",
         "RatingValue": "5",
-        "RatingDate": "2024-01-08T00:00:00",
+        "RatingDate": "2026-11-24T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "00624/0008/0/000"
@@ -2763,7 +2763,7 @@
         "AddressLine4": "",
         "PostCode": "W1B 3AP",
         "RatingValue": "5",
-        "RatingDate": "2024-08-03T00:00:00",
+        "RatingDate": "2026-11-24T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "01217/0298/0/000"
@@ -2888,7 +2888,7 @@
         "AddressLine4": "",
         "PostCode": "WC2R 0DW",
         "RatingValue": "5",
-        "RatingDate": "2024-05-11T00:00:00",
+        "RatingDate": "2026-11-24T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "01576/0088/0/000"
@@ -3063,7 +3063,7 @@
         "AddressLine4": "",
         "PostCode": "W1S 1HN",
         "RatingValue": "5",
-        "RatingDate": "2024-01-31T00:00:00",
+        "RatingDate": "2026-11-11T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "12/00089/COMM"
@@ -3508,9 +3508,9 @@
         "BusinessName": "Pret A Manger",
         "BusinessTypeID": 7844,
         "AddressLine1": "101 Kilburn High Road",
-        "AddressLine2": "London",
-        "AddressLine3": "",
-        "AddressLine4": "",
+        "AddressLine2": "",
+        "AddressLine3": "London",
+        "AddressLine4": "Brent",
         "PostCode": "NW6 6JE",
         "RatingValue": "5",
         "RatingDate": "2025-01-28T00:00:00",
@@ -3521,8 +3521,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.193952,
-          51.538004
+          -0.1941181,
+          51.5383143
         ]
       }
     },
@@ -3857,10 +3857,10 @@
         "FHRSID": 626698,
         "BusinessName": "Pret a Manger",
         "BusinessTypeID": 1,
-        "AddressLine1": "46-48 London Designer Outlet",
-        "AddressLine2": "Wembley Park Boulevard",
+        "AddressLine1": "46 - 48 London Designer Outlet Wembley Park Boulevard",
+        "AddressLine2": "",
         "AddressLine3": "Wembley",
-        "AddressLine4": "",
+        "AddressLine4": "Brent",
         "PostCode": "HA9 0FD",
         "RatingValue": "5",
         "RatingDate": "2024-09-12T00:00:00",
@@ -8738,7 +8738,7 @@
         "AddressLine4": "Herts",
         "PostCode": "SG1 5ES",
         "RatingValue": "5",
-        "RatingDate": "2024-12-17T00:00:00",
+        "RatingDate": "2026-11-10T00:00:00",
         "LocalAuthorityName": "Stevenage",
         "LocalAuthorityCode": "161",
         "LocalAuthorityBusinessID": "23/00104/REST"
@@ -9163,7 +9163,7 @@
         "AddressLine4": "",
         "PostCode": "W1T 3JB",
         "RatingValue": "5",
-        "RatingDate": "2024-04-29T00:00:00",
+        "RatingDate": "2026-11-26T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "14/00334/COMM"
@@ -11123,6 +11123,31 @@
         "coordinates": [
           -2.75618696212769,
           50.7263526916504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "FHRSID": 2022282,
+        "BusinessName": "Pret a Manger (Europe) Ltd",
+        "BusinessTypeID": 1,
+        "AddressLine1": "",
+        "AddressLine2": "63 Tottenham Court Road",
+        "AddressLine3": "",
+        "AddressLine4": "London",
+        "PostCode": "W1T 2ES",
+        "RatingValue": "AwaitingInspection",
+        "RatingDate": "1901-01-01T00:00:00",
+        "LocalAuthorityName": "Camden",
+        "LocalAuthorityCode": "506",
+        "LocalAuthorityBusinessID": "208043"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.133873,
+          51.5199347
         ]
       }
     }
