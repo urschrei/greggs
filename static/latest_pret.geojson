@@ -2357,11 +2357,11 @@
         "FHRSID": 427763,
         "BusinessName": "Pret A Manger",
         "BusinessTypeID": 1,
-        "AddressLine1": "75b Verde 10 Bressenden Place",
+        "AddressLine1": "BASEMENT AND GROUND FLOOR PART 25 VILLIERS STREET",
         "AddressLine2": "",
-        "AddressLine3": "London",
+        "AddressLine3": "LONDON",
         "AddressLine4": "",
-        "PostCode": "SW1E 5DH",
+        "PostCode": "WC2N 6ND",
         "RatingValue": "2",
         "RatingDate": "2026-08-19T00:00:00",
         "LocalAuthorityName": "Westminster",
@@ -2371,8 +2371,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.1425974,
-          51.4981454
+          -0.1238034,
+          51.5082184
         ]
       }
     },
@@ -2663,7 +2663,7 @@
         "AddressLine4": "",
         "PostCode": "SW1W 0QP",
         "RatingValue": "5",
-        "RatingDate": "2024-01-24T00:00:00",
+        "RatingDate": "2026-12-05T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "00915/0092/0/000"
@@ -3856,7 +3856,7 @@
       "properties": {
         "FHRSID": 626698,
         "BusinessName": "Pret a Manger",
-        "BusinessTypeID": 1,
+        "BusinessTypeID": 7841,
         "AddressLine1": "46 - 48 London Designer Outlet Wembley Park Boulevard",
         "AddressLine2": "",
         "AddressLine3": "Wembley",
@@ -6063,7 +6063,7 @@
         "AddressLine4": "",
         "PostCode": "SW1E 5DH",
         "RatingValue": "5",
-        "RatingDate": "2024-01-24T00:00:00",
+        "RatingDate": "2026-12-05T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "18/00180/COMM"
@@ -6662,8 +6662,8 @@
         "AddressLine3": "LONDON",
         "AddressLine4": "",
         "PostCode": "W2 2EN",
-        "RatingValue": "5",
-        "RatingDate": "2024-04-06T00:00:00",
+        "RatingValue": "2",
+        "RatingDate": "2026-11-07T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "19/00504/COMM"
@@ -11037,8 +11037,8 @@
         "AddressLine3": "",
         "AddressLine4": "",
         "PostCode": "EC3M 6BL",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
+        "RatingValue": "5",
+        "RatingDate": "2026-11-23T00:00:00",
         "LocalAuthorityName": "City of London Corporation",
         "LocalAuthorityCode": "508",
         "LocalAuthorityBusinessID": "26/00653/COMM"
