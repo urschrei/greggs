@@ -2129,31 +2129,6 @@
     {
       "type": "Feature",
       "properties": {
-        "FHRSID": 425562,
-        "BusinessName": "Pret a Manger",
-        "BusinessTypeID": 7844,
-        "AddressLine1": "",
-        "AddressLine2": "67 Tottenham Court Road",
-        "AddressLine3": "",
-        "AddressLine4": "London",
-        "PostCode": "W1T 2EY",
-        "RatingValue": "5",
-        "RatingDate": "2023-01-30T00:00:00",
-        "LocalAuthorityName": "Camden",
-        "LocalAuthorityCode": "506",
-        "LocalAuthorityBusinessID": "57702"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.1343824,
-          51.5201676
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "FHRSID": 425600,
         "BusinessName": "Pret A Manger",
         "BusinessTypeID": 7844,
@@ -2563,7 +2538,7 @@
         "AddressLine4": "",
         "PostCode": "W1K 4BE",
         "RatingValue": "5",
-        "RatingDate": "2024-05-02T00:00:00",
+        "RatingDate": "2026-12-09T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "00745/0032/0/000"
@@ -2813,7 +2788,7 @@
         "AddressLine4": "",
         "PostCode": "W1F 7HY",
         "RatingValue": "5",
-        "RatingDate": "2024-05-07T00:00:00",
+        "RatingDate": "2026-12-09T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "01373/0027/0/000"
@@ -4113,7 +4088,7 @@
         "AddressLine4": "",
         "PostCode": "W2 1NJ",
         "RatingValue": "5",
-        "RatingDate": "2024-03-18T00:00:00",
+        "RatingDate": "2026-12-12T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "11/00082/COMM"
@@ -5713,7 +5688,7 @@
         "AddressLine4": "",
         "PostCode": "W1D 2DH",
         "RatingValue": "5",
-        "RatingDate": "2024-05-11T00:00:00",
+        "RatingDate": "2026-12-01T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "17/00405/COMM"
@@ -6538,7 +6513,7 @@
         "AddressLine4": "London",
         "PostCode": "NW3 6LP",
         "RatingValue": "5",
-        "RatingDate": "2023-03-21T00:00:00",
+        "RatingDate": "2026-12-08T00:00:00",
         "LocalAuthorityName": "Camden",
         "LocalAuthorityCode": "506",
         "LocalAuthorityBusinessID": "196111"
@@ -6713,7 +6688,7 @@
         "AddressLine4": "",
         "PostCode": "SW3 1JJ",
         "RatingValue": "5",
-        "RatingDate": "2023-09-12T00:00:00",
+        "RatingDate": "2026-11-06T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "19/00518/COMM"
@@ -6963,7 +6938,7 @@
         "AddressLine4": "London",
         "PostCode": "NW1 3AX",
         "RatingValue": "5",
-        "RatingDate": "2023-10-23T00:00:00",
+        "RatingDate": "2026-12-09T00:00:00",
         "LocalAuthorityName": "Camden",
         "LocalAuthorityCode": "506",
         "LocalAuthorityBusinessID": "198031"
@@ -10887,8 +10862,8 @@
         "AddressLine3": "London",
         "AddressLine4": "Wandsworth",
         "PostCode": "SW15 2UE",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
+        "RatingValue": "5",
+        "RatingDate": "2026-11-25T00:00:00",
         "LocalAuthorityName": "Wandsworth",
         "LocalAuthorityCode": "532",
         "LocalAuthorityBusinessID": "26656"
@@ -10912,8 +10887,8 @@
         "AddressLine3": "London",
         "AddressLine4": "",
         "PostCode": "E1 6EG",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
+        "RatingValue": "5",
+        "RatingDate": "2026-12-08T00:00:00",
         "LocalAuthorityName": "Tower Hamlets",
         "LocalAuthorityCode": "530",
         "LocalAuthorityBusinessID": "219729"
@@ -11112,8 +11087,8 @@
         "AddressLine3": "Bridport",
         "AddressLine4": "Dorset",
         "PostCode": "DT6 4SB",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
+        "RatingValue": "5",
+        "RatingDate": "2026-12-08T00:00:00",
         "LocalAuthorityName": "Dorset",
         "LocalAuthorityCode": "085",
         "LocalAuthorityBusinessID": "49686"
@@ -11137,8 +11112,8 @@
         "AddressLine3": "",
         "AddressLine4": "London",
         "PostCode": "W1T 2ES",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
+        "RatingValue": "5",
+        "RatingDate": "2026-12-14T00:00:00",
         "LocalAuthorityName": "Camden",
         "LocalAuthorityCode": "506",
         "LocalAuthorityBusinessID": "208043"
