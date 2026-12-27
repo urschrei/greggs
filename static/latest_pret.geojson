@@ -2363,7 +2363,7 @@
         "AddressLine4": "",
         "PostCode": "W1U 2RJ",
         "RatingValue": "5",
-        "RatingDate": "2024-03-04T00:00:00",
+        "RatingDate": "2026-11-27T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "00283/0024/0/000"
@@ -2462,8 +2462,8 @@
         "AddressLine3": "LONDON",
         "AddressLine4": "",
         "PostCode": "W1W 5QX",
-        "RatingValue": "5",
-        "RatingDate": "2024-04-13T00:00:00",
+        "RatingValue": "4",
+        "RatingDate": "2026-11-18T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "00603/0244/0/000"
@@ -2588,7 +2588,7 @@
         "AddressLine4": "",
         "PostCode": "SW1Y 6PP",
         "RatingValue": "5",
-        "RatingDate": "2024-08-20T00:00:00",
+        "RatingDate": "2026-12-17T00:00:00",
         "LocalAuthorityName": "Westminster",
         "LocalAuthorityCode": "533",
         "LocalAuthorityBusinessID": "00812/0021/0/000"
@@ -7488,7 +7488,7 @@
         "AddressLine4": "Warwickshire",
         "PostCode": "B77 5PS",
         "RatingValue": "5",
-        "RatingDate": "2024-12-05T00:00:00",
+        "RatingDate": "2026-12-15T00:00:00",
         "LocalAuthorityName": "North Warwickshire",
         "LocalAuthorityCode": "317",
         "LocalAuthorityBusinessID": "33204"
@@ -10929,31 +10929,6 @@
     {
       "type": "Feature",
       "properties": {
-        "FHRSID": 1977986,
-        "BusinessName": "Pret A Manger",
-        "BusinessTypeID": 1,
-        "AddressLine1": "SUPERMARKET FILLING STATION HERTFORD ROAD",
-        "AddressLine2": "",
-        "AddressLine3": "MARLBOROUGH",
-        "AddressLine4": "",
-        "PostCode": "SN8 4FD",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
-        "LocalAuthorityName": "Wiltshire",
-        "LocalAuthorityCode": "709",
-        "LocalAuthorityBusinessID": "PI/1000000807"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.721759,
-          51.4149859
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "FHRSID": 1994129,
         "BusinessName": "Pret A Manger",
         "BusinessTypeID": 1,
@@ -10962,8 +10937,8 @@
         "AddressLine3": "Newtonwood Lane",
         "AddressLine4": "Tibshelf",
         "PostCode": "DE55 5TZ",
-        "RatingValue": "AwaitingInspection",
-        "RatingDate": "1901-01-01T00:00:00",
+        "RatingValue": "5",
+        "RatingDate": "2026-12-08T00:00:00",
         "LocalAuthorityName": "Bolsover",
         "LocalAuthorityCode": "063",
         "LocalAuthorityBusinessID": "26/00233/COMM"
